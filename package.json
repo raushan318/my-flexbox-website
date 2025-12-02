@@ -1,0 +1,11 @@
+{
+  "name": "my-flexbox-website",
+  "version": "1.0.0",
+  "description": "Flexbox website with CSS partials",
+  "scripts": {
+    "build-css": "cleancss -o assets/css/style.min.css assets/css/style.css"
+  },
+  "devDependencies": {
+    "clean-css-cli": "^5.6.0"
+  }
+}
